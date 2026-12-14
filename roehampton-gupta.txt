@@ -1,0 +1,5 @@
+Software Engineering - CMP-N204-0
+Lab 1 - Version Control and Developer Tools
+
+This file demonstrates Git version control using
+Visual Studio Code and GitHub.
